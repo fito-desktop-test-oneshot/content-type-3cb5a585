@@ -4,7 +4,6 @@ import io.javalin.Javalin
 
 fun main() {
     Javalin.create().get("/orders") { ctx ->
-        ctx.header("Content-Type", "text/plain")
-        ctx.result("""[{"id":1,"total":42.00}]""")
+        ctx.json(listOf(mapOf("id" to 1, "total" to 42.00)))
     }.start(7000)
 }

@@ -1,3 +1,4 @@
 2026-04-19T10:02:11Z GET /orders -> 200 content-type=text/plain body=[{"id":1,"total":42.00}]
 2026-04-19T10:02:12Z GET /orders -> 200 content-type=text/plain body=[{"id":1,"total":42.00}]
 2026-04-19T10:02:40Z client argon-web: refused body, expected JSON
+2026-04-19T10:09:03Z GET /orders -> 200 content-type=application/json body=[{"id":1,"total":42.00}]
