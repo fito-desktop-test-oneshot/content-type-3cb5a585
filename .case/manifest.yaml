@@ -1,6 +1,6 @@
 title: The Endpoint That Describes Itself Wrongly
 type: diagnostic
-version: "1.0.0"
+version: "1.1.0"
 status: draft
 estimated_duration_minutes: 45
 language: en
@@ -10,5 +10,5 @@ authors:
     email: pasemes@gmail.com
 submission:
   method: pull_request
-  target_branch: v1.0.0
+  target_branch: v1.1.0
   student_branch: solution

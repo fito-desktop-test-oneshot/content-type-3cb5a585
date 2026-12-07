@@ -1,3 +1,3 @@
-branch: case/solution-v1.0.0
+branch: case/solution-v1.1.0
 visibility: post_completion
 notes: "The exemplar makes the orders endpoint's declared media type describe the JSON body it returns; the seeded suite passes."
