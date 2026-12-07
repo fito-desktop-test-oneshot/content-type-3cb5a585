@@ -1,0 +1,16 @@
+questions:
+  - id: media-type-is-declared-not-detected
+    type: multiple_choice
+    prompt: "An endpoint returns a JSON array while declaring `Content-Type: text/plain`. Which statement best describes what a client receives?"
+    knowledge_components: [concept:probe-3cb5a585.media-type-mime-type]
+    bloom_level: KNOWLEDGE
+    choices:
+      - id: a
+        text: "The body's bytes, unchanged, carrying the label the sender declared — whether they parse as JSON is a separate question from what the header says."
+      - id: b
+        text: "The bytes converted to plain text, because the declared media type governs how the body is encoded."
+      - id: c
+        text: "An error, because a sender refuses to emit a response whose label and body disagree."
+      - id: d
+        text: "The label corrected on the way out, since the media type is derived from the body's contents."
+    answer: a

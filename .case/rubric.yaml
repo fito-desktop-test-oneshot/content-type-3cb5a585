@@ -1,0 +1,45 @@
+criteria:
+  - id: media-type-declaration
+    title: "The response's declared media type describes the body it carries"
+    knowledge_component: concept:probe-3cb5a585.media-type-mime-type
+    bloom_level: APPLICATION
+    weight: 65
+    levels:
+      - score: 0
+        label: Not achieved
+        description: "The response still declares a media type that does not describe the body it carries."
+      - score: 1
+        label: Partial
+        description: "The declaration was changed, but to a media type that still does not describe the body."
+      - score: 2
+        label: Achieved
+        description: "The response declares a media type that describes the JSON body it carries, and the endpoint still serves that body unchanged."
+      - score: 3
+        label: Exemplary
+        description: "As achieved, and the declared media type is the registered one for the body's format, claiming no parameter the response does not honour."
+    evaluation_method:
+      type: ai
+      prompt_hint: "Read the learner's final patch. Judge whether the media type the orders response declares describes the JSON body the endpoint returns, that the body itself was left intact, and — for the top rung — that the declared type is the registered name for JSON with no parameter the response does not honour."
+
+  - id: suite-green
+    title: "The seeded suite passes, and the repair is visible in it"
+    knowledge_component: concept:probe-3cb5a585.media-type-mime-type
+    bloom_level: APPLICATION
+    weight: 35
+    levels:
+      - score: 0
+        label: Not achieved
+        description: "The run reports `ordersMediaTypeIsJson` as failed."
+      - score: 1
+        label: Partial
+        description: "The run reports `ordersMediaTypeIsJson` as passed but another seeded test as failed."
+      - score: 2
+        label: Achieved
+        description: "The run reports every seeded test as passed."
+      - score: 3
+        label: Exemplary
+        description: "As achieved, and the run reports a test the learner added that pins the orders response's media type."
+    evaluation_method:
+      type: automated
+      command: "./gradlew test"
+      passing_condition: "The command exits 0 and every seeded test passes, including `ordersMediaTypeIsJson`."

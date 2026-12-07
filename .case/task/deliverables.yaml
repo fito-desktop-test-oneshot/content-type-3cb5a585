@@ -1,0 +1,5 @@
+deliverables:
+  - type: code_change
+    description: "The orders endpoint's response declaration matches the body it returns."
+  - type: tests_passing
+    description: "The case's seeded test suite passes."

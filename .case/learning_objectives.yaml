@@ -1,0 +1,5 @@
+learning_objectives:
+  - knowledge_component: concept:probe-3cb5a585.media-type-mime-type
+    bloom_level: APPLICATION
+    description: "Diagnose a response whose declared media type does not describe the body it carries, and repair the declaration so the two agree."
+    weight: primary
